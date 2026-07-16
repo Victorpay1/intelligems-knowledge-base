@@ -1,0 +1,30 @@
+{
+  "content_type_counts": {
+    "blog": 132,
+    "newsletter": 56,
+    "podcast": 65,
+    "short": 99,
+    "stream": 7,
+    "video": 32
+  },
+  "latest_published_at": "2026-07-15",
+  "public_hosts": [
+    "intelligems.beehiiv.com",
+    "intelligems.io",
+    "www.intelligems.io",
+    "www.youtu.be",
+    "www.youtube.com",
+    "youtu.be",
+    "youtube.com"
+  ],
+  "record_count": 391,
+  "schema_version": 1,
+  "snapshot_date": "2026-07-16",
+  "snippet_max_chars": 480,
+  "source_counts": {
+    "blog": 132,
+    "newsletter": 56,
+    "youtube": 203
+  },
+  "sources_sha256": "6b7039c0343e0c2c61cf9a1503fc5b7a4b6a25897844273744a8b79e7e4b2320"
+}

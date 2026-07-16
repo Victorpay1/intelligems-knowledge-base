@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intelligems Knowledge"
+  short_description: "Ground work in Intelligems public expertise"
+  default_prompt: "Use $intelligems-knowledge to ground this ecommerce experimentation task in relevant Intelligems sources."
