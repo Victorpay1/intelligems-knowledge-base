@@ -1,54 +1,48 @@
 # Intelligems Knowledge Base
 
-A community-maintained agent skill that grounds ecommerce experimentation,
-pricing, shipping, offers, checkout, CRO, personalization, analytics, and
-profit-optimization work in Intelligems' public research.
+Give your AI agent source-backed Intelligems research for Shopify
+experimentation, CRO, pricing, offers, checkout, and profit optimization.
 
-The repository contains one portable skill: `intelligems-knowledge`. It bundles
-a sanitized, source-linked snapshot of Intelligems' public blog, Founder
-Newsletter, and YouTube catalog. Its search tool uses only Node.js built-ins,
-resolves data relative to the installed skill, and verifies the record count
-and SHA-256 before every search.
+## What you can do with it
 
-It contains no API keys, credentials, customer data, Slack data, private company
-context, complete articles, complete transcripts, machine paths, or private
-maintenance tooling. Public users need no Python environment, database, server,
-or Intelligems account.
+- Build A/B testing roadmaps.
+- Research pricing, discounts, shipping, subscriptions, and LTV.
+- Generate checkout, upsell, personalization, and landing-page test ideas.
+- Find and cite relevant Intelligems articles, newsletters, and videos.
 
 ## Install
-
-List the available skill:
-
-```bash
-npx skills add Victorpay1/intelligems-knowledge-base --list
-```
-
-Install it into the current project:
 
 ```bash
 npx skills add Victorpay1/intelligems-knowledge-base \
   --skill intelligems-knowledge
 ```
 
-Installed copies do not update silently. Apply upstream releases with:
+Then ask your agent questions naturally, such as:
+
+- “What should a growing Shopify brand test first?”
+- “Should we test percentage-off or dollar-off discounts?”
+- “What should we test at checkout to improve profit?”
+
+## What is included
+
+The skill searches 391 public source cards from the Intelligems blog, Founder
+Newsletter, and YouTube channel. Results include canonical URLs for verification
+and citation.
+
+It requires no API key, database, Python environment, server, or Intelligems
+account. It contains no customer data, private company context, credentials,
+complete articles, or complete transcripts.
+
+Update explicitly with:
 
 ```bash
 npx skills update intelligems-knowledge
 ```
 
-## Maintenance boundary
+## About
 
-The source refresh and sanitizer run in a separate private maintenance system.
-Only the validated public snapshot and portable consumer skill are released
-here. A failed refresh or sanitizer check cannot replace the last valid public
-snapshot.
+Community-maintained by Victor Paytuvi. This is not an official Intelligems
+product or support channel.
 
-This repository is community-maintained by Victor Paytuvi and is not an
-official Intelligems product or support channel. Intelligems names and
-trademarks remain the property of their respective owner.
-
-## Licenses
-
-The skill instructions and search code are available under the [MIT License](LICENSE).
-The generated public-source snapshot is available under
-[Creative Commons Attribution 4.0 International](CONTENT-LICENSE.md).
+Code and instructions: [MIT](LICENSE). Public-source snapshot:
+[CC BY 4.0](CONTENT-LICENSE.md).
